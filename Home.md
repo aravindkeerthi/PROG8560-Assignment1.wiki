@@ -1,0 +1,4 @@
+# why a CAPSTONE customer might want you to use a private repository rather than a public one?
+* It depends on the project, for example if the customer wants to test the functionality of it then he will choose the private repository which can offer security protections that public can't like sensitive passwords, API keys and other information is secured.
+
+* On the contrary, Open-source allows users to freely modify a work, use it in new ways, integrate the work into a larger project or derive a new work based on the original. By removing barriers between innovators, open source promotes a free exchange of ideas within a CAPSTONE project team to drive creative, scientific and technological advancement.
